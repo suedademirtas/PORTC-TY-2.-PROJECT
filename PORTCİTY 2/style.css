@@ -1,0 +1,105 @@
+/* Genel Sayfa Düzeni */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s; /* Tema geçişi için yumuşatma */
+}
+
+/* 4. Madde: Açık ve Koyu Tema Renkleri */
+.light-theme {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.dark-theme {
+    background-color: #1a1a1a;
+    color: #f4f4f4;
+}
+
+/* Navigasyon Menüsü */
+nav {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.dark-theme nav {
+    background: #333;
+}
+
+nav a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+/* 3. Madde: Aktif Menü Sınıfı */
+nav a.active {
+    border-bottom: 2px solid orange;
+}
+
+/* İçerik Alanı */
+#content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* 9. Madde: Görsel Etkileşimi (Büyütme Efekti) */
+#main-image {
+    transition: transform 0.4s ease;
+    display: block;
+    margin: 20px 0;
+}
+
+.büyük-görsel {
+    transform: scale(1.2); /* Görseli %20 büyütür */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Form Tasarımı (Contact Sayfası) */
+.contact-card {
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.dark-theme .contact-card {
+    background: #2a2a2a;
+}
+
+/* Butonlar */
+button {
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    transition: opacity 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Liste Öğeleri (Services Sayfası) */
+#dynamic-activities li {
+    list-style-type: none;
+    padding: 10px;
+    margin: 5px 0;
+    border-left: 5px solid #007bff;
+    background: #f9f9f9;
+    transition: all 0.3s;
+}
+
+.dark-theme #dynamic-activities li {
+    background: #333;
+    color: white;
+}

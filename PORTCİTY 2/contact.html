@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortCity - Bize Ulaşın</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+
+    <div id="header">
+        <nav>
+            <a href="index.html">Ana sayfa</a> |
+            <a href="about.html">Proje Hakkında</a> |
+            <a href="services.html">Hizmetler</a> |
+            <a href="contact.html">Bize Ulaşın</a>
+        </nav>
+        <hr>
+    </div>
+
+    <div id="content">
+        <h1>Bize Ulaşın</h1>
+        <p>Sorularınız veya rezervasyon talepleriniz için aşağıdaki formu doldurabilirsiniz.</p>
+
+        <div class="contact-card">
+            <form id="quick-form">
+                <div style="margin-bottom: 10px;">
+                    <label>Ad Soyad:</label><br>
+                    <input type="text" name="isim" style="width: 100%; padding: 8px;">
+                </div>
+
+                <div style="margin-bottom: 10px;">
+                    <label>E-posta:</label><br>
+                    <input type="email" name="eposta" style="width: 100%; padding: 8px;">
+                </div>
+
+                <div style="margin-bottom: 10px;">
+                    <label>Mesajınız:</label><br>
+                    <textarea name="mesaj" rows="5" style="width: 100%; padding: 8px;"></textarea>
+                </div>
+
+                <button type="submit" style="padding: 10px 20px; cursor: pointer; background-color: #007bff; color: white; border: none; border-radius: 4px;">Gönder</button>
+            </form>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <button id="theme-btn">🎨 Tema Değiştir</button>
+        </div>
+    </div>
+
+    <div id="footer">
+        <hr>
+        <p>© 2025 PortCity Tanıtım Sitesi. Tüm hakları saklıdır.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
